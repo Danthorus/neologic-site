@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEO//LOGIC</title>
+<meta name="description" content="Jeu de casse-tête cyberpunk : 100 défis logiques, 10 chapitres, une histoire et 3 indices par défi.">
+<meta name="claude:search" content="Jeu de casse-tête cyberpunk en français : 100 défis logiques répartis en 10 chapitres reliés par une histoire, 25 mécaniques (lasers, taquin, nonogrammes, sokoban, mines, portes logiques, balance, menteurs, additions codées…) et 3 indices progressifs par défi. Style néon sur ville nocturne, progression enregistrée dans le navigateur.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><button class="logo" id="home">NEO<b>//</b>LOGIC</button><div class="prog"><span id="cnt">0</span>/100 verrous · <span id="gem">0</span> ◆</div></header>
+<main>
+<section id="menu">
+<div class="hero"><div id="scene"></div><div class="cap"><p id="ctag"></p><h1 id="ctitle"></h1></div></div>
+<nav id="chaps" aria-label="Chapitres"></nav>
+<div class="chap"><div id="tale"></div><div><div id="levels"></div><label class="free"><input type="checkbox" id="free"> Accès libre à tous les chapitres</label>
+<button class="btn m" id="wipe">Nouvelle partie</button>
+<div id="sure" hidden><p>Effacer tous tes verrous ouverts, tes éclats et tes indices ? C'est définitif.</p><div class="btns"><button class="btn m" id="yes">Tout effacer</button><button class="btn" id="no">Annuler</button></div></div></div></div>
+</section>
+<section id="play" hidden>
+<div class="game">
+<aside>
+<div class="tag" id="ltag"></div>
+<h2 id="lname"></h2>
+<p id="lline"></p>
+<p id="lbrief"></p>
+<div class="stats"><div>Coups <b id="moves">0</b></div><div id="gemnow"></div></div>
+<div id="stat" role="status"></div>
+<div class="btns"><button class="btn" id="reset">↺ Recommencer</button><button class="btn m" id="back">◂ Chapitre</button></div>
+<div id="hints" aria-live="polite"></div>
+<button class="btn y" id="more"></button>
+<p class="note">Chaque indice retire un éclat ◆. L2C3 veut dire ligne 2, colonne 3.</p>
+</aside>
+<div id="board"></div>
+</div>
+</section>
+</main>
+<div id="win" role="dialog" aria-modal="true" aria-labelledby="wt"><div><h2 id="wt"></h2><p id="wtxt"></p><div id="wtale"></div><div class="btns mid"><button class="btn" id="next"></button><button class="btn m" id="wmenu">Chapitre</button></div></div></div>
+<script src="js/core.js"></script>
+<script src="js/data.js"></script>
+<script src="js/engines1.js"></script>
+<script src="js/engines2.js"></script>
+<script src="js/engines3.js"></script>
+<script src="js/story.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
